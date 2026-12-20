@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [amaangadatiaportfolio.netlify.app](https://amaangadatiaportfolio.netlify.app)
 
-- 📄 Learn more about my experience in [my resume](https://drive.google.com/file/d/1QPB5aedQHpH3f2RKxg2EQ3bDlRSEoljK/view?usp=sharing)
+- 📄 Learn more about my experience in [my resume](https://drive.google.com/file/d/1J778LqTU3oIBkRvtxl5fRYvtpd7Fiwjv/view?usp=sharing)
 
 - 📫 You can reach me at **amaangadatia@gmail.com**
 
