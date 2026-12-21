@@ -3,7 +3,7 @@
 
 - 💼 I built high-volume payment systems at **USAA** with Java, Spring Boot, and Kafka, handling **3–5K transactions per second**
 
-- 🎓 I have a **Master's in Computer Science (AI)** from **Georgia Tech** with a 4.0 GPA, and completed the **Oxford** Artificial Intelligence Programme
+- 🎓 I have a **Master's in Computer Science (AI)** from **Georgia Tech** with a 4.0 GPA, and earned a certificate from the [**Oxford** Artificial Intelligence Programme](https://oxford.credential.getsmarter.com/048655d8-56ef-4c39-9b83-befe0853a813)
 
 - 🔎 I'm looking for my next **backend or full-stack** role
 
