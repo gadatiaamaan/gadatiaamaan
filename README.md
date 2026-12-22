@@ -15,6 +15,8 @@
 
 <h3 align="left">Projects to start with:</h3>
 
+- 🧊 **[ThermaRoute](https://github.com/gadatiaamaan/ThermaRoute):** watches medicine shipped by air, forecasts which shipments heat, cold or flight delays will ruin, and finds the fix in time (Java, Spring Boot, Kafka Streams, TimescaleDB, React)
+
 - 🚀 **[MyCareerTrack](https://github.com/gadatiaamaan/MyCareerTrack):** a job search platform that scores jobs against your profile and tailors your resume (Java, Spring Boot, React, PostgreSQL)
 
 - 🏦 **[Bank ATM](https://github.com/gadatiaamaan/Bank-ATM):** an ATM built on a ledger, where a crash can't lose or invent money (Java)
